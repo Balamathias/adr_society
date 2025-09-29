@@ -1,12 +1,11 @@
 import type { Metadata } from "next"
-import { Inter } from "next/font/google"
+import { Lexend } from "next/font/google"
 import "./globals.css"
 import type React from "react"
 
-const inter = Inter({ 
+const lexend = Lexend({ 
   subsets: ["latin"],
-  display: "swap",
-  variable: "--font-inter",
+  variable: "--font-lexend",
 })
 
 export const metadata: Metadata = {
@@ -23,11 +22,11 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="en" suppressHydrationWarning className={inter.variable}>
+    <html lang="en" suppressHydrationWarning>
       <head>
         <link rel="icon" href="/favicon.ico" />
       </head>
-      <body className={`${inter.className} min-h-screen bg-background font-sans antialiased`}>
+      <body className={`${lexend.className} min-h-screen bg-background antialiased`}>
         {children}
       </body>
     </html>
